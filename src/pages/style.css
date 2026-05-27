@@ -1,0 +1,7 @@
+/* styles.css */
+@media (maxWidth: 768px) {
+    .hero {
+      padding-top: 20px;
+      height: 110vh;
+    }
+  }
